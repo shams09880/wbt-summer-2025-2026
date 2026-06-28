@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form 3 - Registration</title>
+</head>
+<body>
+
+    <h2>Registration</h2>
+    <p>Please complete all fields below.</p>
+    <hr align="left" width="300">
+
+    <form method="post">
+        <div>
+            <label for="f3-name">Full Name</label>
+            <input type="text" id="f3-name" name="fullname" placeholder="Jane Doe">
+        </div>
+        <div>
+            <label for="f3-postal">Postal Code</label>
+            <input type="number" id="f3-postal" name="postal_code" placeholder="10001">
+        </div>
+        <div>
+            <label for="f3-dob">Date of Birth</label>
+            <input type="date" id="f3-dob" name="dob" value="2026-06-25">
+        </div>
+        <div>
+            <label for="f3-email">Email Address</label>
+            <input type="email" id="f3-email" name="email" placeholder="jane@example.com">
+        </div>
+        <div>
+            <label for="f3-pass">Password</label>
+            <input type="password" id="f3-pass" name="password" placeholder="********">
+        </div>
+        <div>
+            <label for="f3-country">Country</label>
+            <select id="f3-country" name="country">
+                <option value="">Select a country...</option>
+                <option value="BD">Bangladesh</option>
+                <option value="US">United States</option>
+                <option value="UK">United Kingdom</option>
+            </select>
+        </div>
+        <div>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </div>
+    </form>
+
+</body>
+</html>
