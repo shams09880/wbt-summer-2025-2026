@@ -7,43 +7,53 @@
 </head>
 <body>
 
-    <h2>Create your workspace</h2>
-    <p>Get Started</p>
+    <div class="form-container">
+        <h2 class="form-title">Create your workspace</h2>
+        <p class="form-subtitle">Get Started</p>
 
-    <form method="post">
-        <div>
-            <label for="f1-name">Full name</label>
-            <input type="text" id="f1-name" name="fullname" placeholder="Jane Doe">
-        </div>
-        <div>
-            <label for="f1-phone">Phone number</label>
-            <input type="number" id="f1-phone" name="phone" placeholder="5551234567">
-        </div>
-        <div>
-            <label for="f1-dob">Date of birth</label>
-            <input type="date" id="f1-dob" name="dob" value="2026-06-25">
-        </div>
-        <div>
-            <label for="f1-email">Work email</label>
-            <input type="email" id="f1-email" name="workemail" placeholder="jane@company.com">
-        </div>
-        <div>
-            <label for="f1-pass">Password</label>
-            <input type="password" id="f1-pass" name="password" placeholder="At least 8 characters">
-        </div>
-        <div>
-            <input type="checkbox" name="product_updates" value="yes" id="f1-updates" checked>
-            <label for="f1-updates">Email me product updates and tips</label>
-        </div>
-        <div>
-            <input type="checkbox" name="terms_agree" value="yes" id="f1-terms">
-            <label for="f1-terms">I agree to the Terms & Privacy Policy</label>
-        </div>
-        <div>
-            <button type="submit">Create workspace</button>
-            <button type="reset">Reset</button>
-        </div>
-    </form>
+        <form method="post" class="workspace-form">
+
+            <div class="form-group">
+                <label for="f1-name" class="form-label">Full name</label>
+                <input type="text" id="f1-name" name="fullname" class="form-input" placeholder="Jane Doe">
+            </div>
+
+            <div class="form-group">
+                <label for="f1-phone" class="form-label">Phone number</label>
+                <input type="number" id="f1-phone" name="phone" class="form-input" placeholder="5551234567">
+            </div>
+
+            <div class="form-group">
+                <label for="f1-dob" class="form-label">Date of birth</label>
+                <input type="date" id="f1-dob" name="dob" class="form-input" value="2026-06-25">
+            </div>
+
+            <div class="form-group">
+                <label for="f1-email" class="form-label">Work email</label>
+                <input type="email" id="f1-email" name="workemail" class="form-input" placeholder="jane@company.com">
+            </div>
+
+            <div class="form-group">
+                <label for="f1-pass" class="form-label">Password</label>
+                <input type="password" id="f1-pass" name="password" class="form-input" placeholder="At least 8 characters">
+            </div>
+
+            <div class="form-group-checkbox">
+                <input type="checkbox" name="product_updates" value="yes" id="f1-updates" class="form-checkbox" checked>
+                <label for="f1-updates" class="checkbox-label">Email me product updates and tips</label>
+            </div>
+
+            <div class="form-group-checkbox">
+                <input type="checkbox" name="terms_agree" value="yes" id="f1-terms" class="form-checkbox">
+                <label for="f1-terms" class="checkbox-label">I agree to the Terms & Privacy Policy</label>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn btn-submit">Create workspace</button>
+                <button type="reset" class="btn btn-reset">Reset</button>
+            </div>
+        </form>
+    </div>
 
 </body>
 </html>
