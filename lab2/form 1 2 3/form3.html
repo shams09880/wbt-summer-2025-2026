@@ -1,60 +1,96 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Form 3 - Registration</title>
+    <title>Create Account</title>
 </head>
+
 <body>
 
-    <div class="form-container">
-        <h2 class="form-title">Registration</h2>
-        <p class="form-subtitle">Please complete all fields below.</p>
-        <hr class="form-divider" align="left" width="300">
+    <form method="post">
 
-        <form method="post" class="registration-form">
+        <h1>Create Your Account</h1>
+        <p>Join us in a couple of steps.</p>
+        <hr>
 
-            <div class="form-group">
-                <label for="f3-name" class="form-label">Full Name</label>
-                <input type="text" id="f3-name" name="fullname" class="form-input" placeholder="Jane Doe">
-            </div>
+        <div class="field">
+            <label for="fullname">Full Name</label>
+            <input type="text"
+                   id="fullname"
+                   name="fullname"
+                   placeholder="Shuvro Kanti Mondal"
+                   required>
+        </div>
 
-            <div class="form-group">
-                <label for="f3-postal" class="form-label">Postal Code</label>
-                <input type="number" id="f3-postal" name="postal_code" class="form-input" placeholder="10001">
-            </div>
+        <div class="field">
+            <label for="age">Age</label>
+            <input type="number"
+                   id="age"
+                   name="age"
+                   placeholder="Enter your age"
+                   required>
+        </div>
 
-            <div class="form-group">
-                <label for="f3-dob" class="form-label">Date of Birth</label>
-                <input type="date" id="f3-dob" name="dob" class="form-input" value="2026-06-25">
-            </div>
+        <div class="field">
+            <label for="dob">Date of Birth</label>
+            <input type="date"
+                   id="dob"
+                   name="dob"
+                   required>
+        </div>
 
-            <div class="form-group">
-                <label for="f3-email" class="form-label">Email Address</label>
-                <input type="email" id="f3-email" name="email" class="form-input" placeholder="jane@example.com">
-            </div>
+        <div class="field">
+            <label for="email">Email Address</label>
+            <input type="email"
+                   id="email"
+                   name="email"
+                   placeholder="yourname@gmail.com"
+                   required>
+        </div>
 
-            <div class="form-group">
-                <label for="f3-pass" class="form-label">Password</label>
-                <input type="password" id="f3-pass" name="password" class="form-input" placeholder="********">
-            </div>
+        <div class="field">
+            <label for="password">Password</label>
+            <input type="password"
+                   id="password"
+                   name="password"
+                   placeholder="****"
+                   minlength="4"
+                   required>
+        </div>
 
-            <div class="form-group">
-                <label for="f3-country" class="form-label">Country</label>
-                <select id="f3-country" name="country" class="form-select">
-                    <option value="">Select a country...</option>
-                    <option value="BD">Bangladesh</option>
-                    <option value="US">United States</option>
-                    <option value="UK">United Kingdom</option>
-                </select>
-            </div>
+        <div class="field">
+            <label>Preferred Contact</label>
 
-            <div class="form-actions">
-                <button type="submit" class="btn btn-submit">Submit</button>
-                <button type="reset" class="btn btn-reset">Reset</button>
-            </div>
-        </form>
-    </div>
+            <input type="radio"
+                   name="contact"
+                   value="email">
+            Email
+
+            <input type="radio"
+                   name="contact"
+                   value="phone">
+            Phone
+
+            <input type="radio"
+                   name="contact"
+                   value="sms">
+            SMS
+        </div>
+
+        <div class="buttons">
+
+            <button type="submit">
+                Submit
+            </button>
+
+            <button type="reset">
+                Reset
+            </button>
+
+        </div>
+
+    </form>
 
 </body>
+
 </html>
