@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacts</title>
+</head>
+<body>
+    <nav>
+        <a href="../index.html">Home</a> |
+        <a href="Education.html">Education</a> |
+        <a href="Experience.html">Experience</a> |
+        <a href="Projects.html">Projects</a> |
+    </nav>
+    <hr>
+    <h1>Contacts</h1>
+
+    <fieldset>
+        <legend>My Documents</legend>
+        <ul>
+            <li>
+                <strong>Resume / CV:</strong>
+                <a href="../Image/cv.pdf" target="_blank">View CV</a> |
+                <a href="../Image/cv.pdf" download>Download</a>
+            </li>
+            <li>
+                <strong>Academic Transcript:</strong>
+                <a href="../Image/transcript.png" target="_blank">View PNG</a> |
+                <a href="../Image/transcript.png" download>Download</a>
+            </li>
+        </ul>
+    </fieldset>
+
+    <br>
+
+    <form method="post">
+        <fieldset>
+            <legend>please fillup this form</legend>
+            <table>
+                <tr>
+                    <td><label for="first_name">First Name:</label></td>
+                    <td><input type="text" id="first_name" name="first_name" required></td>
+                </tr>
+                <tr>
+                    <td><label for="last_name">Last Name:</label></td>
+                    <td><input type="text" id="last_name" name="last_name" required></td>
+                </tr>
+                <tr>
+                    <td><label for="email">Email:</label></td>
+                    <td><input type="email" id="email" name="email" required></td>
+                </tr>
+                <tr>
+                    <td><label>Gender:</label></td>
+                    <td>
+                        <input type="radio" name="gender" value="male">Male
+                        <input type="radio" name="gender" value="female">Female
+                    </td>
+                </tr>
+                <tr>
+                    <td><label>Services:</label></td>
+                    <td>
+                        <input type="checkbox" name="services" value="web development">Web Development
+                        <input type="checkbox" name="services" value="ai/ml">AI/ML
+                        <input type="checkbox" name="services" value="backend">Backend
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="reason_of_contact">Reason of Contact:</label>
+                    </td>
+                    <td>
+                        <select id="reason_of_contact" name="reason_of_contact">
+                            <option value="job">Job</option>
+                            <option value="projects">Projects</option>
+                            <option value="thesis">Thesis</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="book_slot">Book Slot:</label></td>
+                    <td><input type="datetime-local" id="book_slot" name="book_slot"></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td>
+                        <br>
+                        <input type="submit" value="Submit">
+                        <input type="reset" value="Reset">
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+    </form>
+    <footer>
+        <p>&copy; 2026 Shuvro Kanti Mondal</p>
+    </footer>
+</body>
+</html>
