@@ -1,6 +1,10 @@
 {
   "ExpandedNodes": [
-    ""
+    "",
+    "\\portfolio",
+    "\\portfolio\\html",
+    "\\portfolio\\Image"
   ],
+  "SelectedNode": "\\portfolio\\index.html",
   "PreviewInSolutionExplorer": false
 }
